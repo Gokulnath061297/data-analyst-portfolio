@@ -7,7 +7,7 @@ from raw data to cleaning, analysis, dashboards and business recommendations.
 
 | # | Project | Tools | Status |
 |---|---------|-------|--------|
-| 1 | Sales Performance Analysis | SQL, Power BI | 🚧 In progress |
+| 1 | [Olist E-Commerce Sales Analysis](https://github.com/Gokulnath061297/olist-ecommerce-sales-analysis): sales growth, delivery delays, customer retention and regional performance across ~100k Brazilian orders | Power BI (Power Query, DAX, Data Modelling) | ✅ Complete |
 | 2 | Customer Behaviour EDA | Python (pandas, seaborn) | ⏳ Planned |
 | 3 | End-to-End Capstone | SQL, Python, Power BI | ⏳ Planned |
 
